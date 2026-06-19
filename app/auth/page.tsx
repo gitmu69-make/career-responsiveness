@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { apiClient } from '../../lib/api-client';
+import { apiClient } from '../lib/api-client';
 
 type UserType = 'student' | 'employer';
 type AuthMode = 'login' | 'register';

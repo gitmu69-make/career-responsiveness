@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { useUser } from '../lib/hooks';
+import { useUser } from '../../lib/hooks';
 
 export default function EmployerDashboard() {
   const { data: user, loading: userLoading, logout } = useUser();

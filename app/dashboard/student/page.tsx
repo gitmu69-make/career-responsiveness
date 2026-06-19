@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { useUser, useJobRecommendations, useStudentProfile } from '../lib/hooks';
+import { useUser, useJobRecommendations, useStudentProfile } from '../../lib/hooks';
 
 export default function StudentDashboard() {
   const { data: user, loading: userLoading, logout } = useUser();
