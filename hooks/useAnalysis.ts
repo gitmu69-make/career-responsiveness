@@ -191,7 +191,7 @@ export function useRecommendations() {
   const getLearningPath = useCallback(async (jobId: string): Promise<LearningPath | null> => {
     try {
       setLoading(true);
-      const response = await apiClient.get(`/recommendations/learning-path/${jobId}`);
+      const response = await apiClient.get<LearningPath>(`/recommendations/learning-path/${jobId}`);
 
       if (response.error) {
         setError(response.error);
