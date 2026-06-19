@@ -1,0 +1,6 @@
+{
+  "name": "Gradion Career Mapping Platform",
+  "description": "Gradion Career Mapping Platform: Bridging Ambition with West Africa's Tech Industry. An AI-powered workforce alignment engine with localized job intelligence, tailored academic & professional path tracking, and curriculum mismatch auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
